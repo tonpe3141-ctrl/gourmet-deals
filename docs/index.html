@@ -12,26 +12,30 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #faf7f2;
+      --bg: #f6f3ee;
       --surface: #ffffff;
-      --surface-soft: #f4efe7;
-      --ink: #221c18;
-      --ink-sub: #61554d;
-      --ink-muted: #8a7c72;
-      --line: #e7ded3;
-      --accent: #d94e2a;
-      --accent-soft: #fdece6;
-      --kids: #1f7a5a;
+      --surface-soft: #f2ede6;
+      --ink: #1f1a17;
+      --ink-sub: #574d46;
+      --ink-muted: #84776e;
+      --line: #e5ddd2;
+      --accent: #d14524;
+      --accent-dark: #b3371a;
+      --accent-soft: #fdf0ec;
+      --kids: #187254;
       --kids-soft: #e6f5ef;
       --new: #1d4ed8;
-      --new-soft: #e8f0fe;
+      --new-soft: #e9f0ff;
       --warn: #b45309;
       --warn-soft: #fef3c7;
+      --today: #be123c;
+      --today-soft: #ffe4e6;
       --upcoming: #6d28d9;
       --upcoming-soft: #f3e8ff;
       --star: #d97706;
       --radius: 14px;
-      --shadow: 0 2px 10px rgba(34, 28, 24, 0.06);
+      --shadow: 0 2px 10px rgba(31, 26, 23, 0.055);
+      --shadow-hover: 0 10px 26px rgba(31, 26, 23, 0.1);
     }
 
     * { box-sizing: border-box; }
@@ -42,29 +46,29 @@
       color: var(--ink);
       font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
       -webkit-font-smoothing: antialiased;
-      line-height: 1.55;
+      line-height: 1.6;
     }
 
     a { color: inherit; }
 
     .wrap {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 0 16px 64px;
+      padding: 0 18px 68px;
     }
 
     /* Header */
     .hero {
-      background: linear-gradient(135deg, #2b211c 0%, #432b22 60%, #6b3523 100%);
+      background: linear-gradient(135deg, #271d18 0%, #3d271f 58%, #5e2e1e 100%);
       color: #fffaf5;
-      padding: 22px 0 24px;
-      margin-bottom: 18px;
+      padding: 24px 0 26px;
+      margin-bottom: 22px;
       border-bottom: 4px solid var(--accent);
     }
     .hero-inner {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 0 16px;
+      padding: 0 18px;
     }
     .hero-top {
       display: flex;
@@ -81,26 +85,26 @@
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.04em;
-      background: rgba(255,255,255,0.14);
-      padding: 4px 10px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 4px 11px;
       border-radius: 999px;
     }
     .asof-pill {
       font-size: 12px;
-      color: #f3ddd2;
+      color: #f0dad0;
     }
     .hero h1 {
-      margin: 0 0 6px;
-      font-size: clamp(20px, 4.4vw, 28px);
+      margin: 0 0 8px;
+      font-size: clamp(20px, 3.6vw, 28px);
       font-weight: 900;
-      line-height: 1.3;
+      line-height: 1.32;
       letter-spacing: -0.01em;
     }
     .hero-lede {
-      margin: 0 0 14px;
+      margin: 0 0 16px;
       font-size: 14px;
-      color: #f4e6de;
-      max-width: 780px;
+      color: #f3e5dd;
+      max-width: 820px;
     }
     .hero-stats {
       display: flex;
@@ -108,10 +112,10 @@
       gap: 8px;
     }
     .stat-chip {
-      background: rgba(255,255,255,0.12);
-      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.17);
       border-radius: 10px;
-      padding: 5px 11px;
+      padding: 5px 12px;
       font-size: 12px;
       display: inline-flex;
       align-items: baseline;
@@ -129,51 +133,51 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 10px;
-      margin: 22px 0 12px;
+      margin: 26px 0 14px;
     }
     .sec-title {
       margin: 0;
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 900;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
     }
     .sec-title .bar {
       width: 5px;
-      height: 18px;
+      height: 19px;
       border-radius: 3px;
       background: var(--accent);
       display: inline-block;
     }
     .sec-sub {
-      font-size: 12px;
+      font-size: 12.5px;
       color: var(--ink-muted);
     }
 
     /* Top 3 spotlight */
     .top3-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
       margin-bottom: 18px;
     }
     .top3-card {
       background: var(--surface);
-      border: 1.5px solid #f0d7ca;
+      border: 1.5px solid #efd5c7;
       border-radius: var(--radius);
-      padding: 13px 14px;
+      padding: 15px 16px;
       box-shadow: var(--shadow);
       cursor: pointer;
-      transition: transform 0.14s ease, box-shadow 0.14s ease;
-      position: relative;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 7px;
     }
     .top3-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(217, 78, 42, 0.12);
+      border-color: var(--accent);
+      box-shadow: 0 8px 20px rgba(209, 69, 36, 0.12);
     }
     .top3-head {
       display: flex;
@@ -185,29 +189,33 @@
       background: var(--accent);
       color: #fff;
       font-size: 11px;
-      font-weight: 900;
-      padding: 2px 8px;
+      font-weight: 800;
+      padding: 3px 9px;
       border-radius: 999px;
+      white-space: nowrap;
     }
     .top3-big {
       font-size: 16px;
       font-weight: 900;
       color: var(--accent);
+      white-space: nowrap;
     }
     .top3-chain {
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
       color: var(--ink-sub);
     }
     .top3-title {
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 1.35;
+      font-size: 14.5px;
+      font-weight: 800;
+      line-height: 1.4;
+      color: var(--ink);
     }
     .top3-period {
-      font-size: 11px;
+      font-size: 12px;
       color: var(--ink-muted);
       margin-top: auto;
+      padding-top: 4px;
     }
 
     /* Filter Panel */
@@ -215,11 +223,11 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      padding: 12px 14px;
-      box-shadow: var(--shadow);
-      margin-bottom: 16px;
+      padding: 14px 16px;
+      box-shadow: 0 -14px 0 4px var(--bg), 0 4px 16px rgba(31, 26, 23, 0.08);
+      margin-bottom: 18px;
       position: sticky;
-      top: 8px;
+      top: 10px;
       z-index: 20;
     }
     .quick-row {
@@ -236,40 +244,28 @@
       font-family: inherit;
       font-size: 12.5px;
       font-weight: 700;
-      padding: 6px 11px;
+      padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.12s ease;
     }
-    .toggle-btn:hover { border-color: #cbbba9; }
+    .toggle-btn:hover { border-color: #c8b8a7; }
     .toggle-btn.active {
       background: var(--ink);
       color: #fff;
       border-color: var(--ink);
     }
-    .toggle-btn.active.kids {
-      background: var(--kids);
-      border-color: var(--kids);
-    }
-    .toggle-btn.active.new {
-      background: var(--new);
-      border-color: var(--new);
-    }
-    .toggle-btn.active.soon {
-      background: var(--warn);
-      border-color: var(--warn);
-    }
-    .toggle-btn.active.fav {
-      background: var(--star);
-      border-color: var(--star);
-    }
+    .toggle-btn.active.kids { background: var(--kids); border-color: var(--kids); }
+    .toggle-btn.active.new { background: var(--new); border-color: var(--new); }
+    .toggle-btn.active.soon { background: var(--warn); border-color: var(--warn); }
+    .toggle-btn.active.fav { background: var(--star); border-color: var(--star); }
 
     .cat-row {
       display: flex;
       gap: 6px;
       overflow-x: auto;
       padding-bottom: 6px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       scrollbar-width: thin;
     }
     .cat-btn {
@@ -279,9 +275,9 @@
       background: #fff;
       color: var(--ink-sub);
       font-family: inherit;
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
-      padding: 5px 11px;
+      padding: 5px 12px;
       border-radius: 8px;
       cursor: pointer;
     }
@@ -303,10 +299,10 @@
       align-items: center;
     }
     .search-input {
-      flex: 1 1 200px;
+      flex: 1 1 240px;
       border: 1px solid var(--line);
       border-radius: 9px;
-      padding: 8px 12px;
+      padding: 9px 13px;
       font-family: inherit;
       font-size: 13.5px;
       background: var(--bg);
@@ -320,25 +316,23 @@
     .sort-select {
       border: 1px solid var(--line);
       border-radius: 9px;
-      padding: 8px 10px;
+      padding: 9px 12px;
       font-family: inherit;
       font-size: 13px;
       background: #fff;
       color: var(--ink);
       cursor: pointer;
     }
-    .result-meta {
-      font-size: 12px;
-      color: var(--ink-muted);
-      margin-left: auto;
-    }
 
-    /* Deal Cards (Coupon ticket style) */
+    /* Deal Cards Grid */
     .deals-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      align-items: stretch;
     }
+
+    /* Unified Ticket Card */
     .ticket {
       background: var(--surface);
       border: 1px solid var(--line);
@@ -347,15 +341,14 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.14s ease, box-shadow 0.14s ease;
-      position: relative;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
     .ticket:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 22px rgba(34, 28, 24, 0.09);
+      box-shadow: var(--shadow-hover);
     }
     .ticket.is-ended {
-      opacity: 0.58;
+      opacity: 0.6;
       filter: grayscale(0.35);
     }
     .ticket.highlight {
@@ -363,153 +356,190 @@
       outline-offset: 2px;
     }
 
-    .ticket-top {
+    /* Row 1: Uniform Red/Purple/Gray Offer Banner (full width, never clips!) */
+    .ticket-banner {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+      color: #ffffff;
+      padding: 12px 15px;
+      min-height: 54px;
       display: flex;
-      align-items: stretch;
-      border-bottom: 1.5px dashed var(--line);
-      background: linear-gradient(90deg, #fff6f2 0%, #ffffff 65%);
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
       position: relative;
+      border-bottom: 2px dashed rgba(255, 255, 255, 0.38);
     }
-    .ticket-top::before,
-    .ticket-top::after {
+    .ticket.is-upcoming .ticket-banner {
+      background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
+    }
+    .ticket.is-ended .ticket-banner {
+      background: linear-gradient(135deg, #7d736c 0%, #5c534d 100%);
+    }
+    /* Ticket notches on banner bottom edge */
+    .ticket-banner::before,
+    .ticket-banner::after {
       content: "";
       position: absolute;
-      bottom: -8px;
+      bottom: -7px;
       width: 14px;
       height: 14px;
       border-radius: 50%;
       background: var(--bg);
-      border: 1px solid var(--line);
+      z-index: 2;
     }
-    .ticket-top::before { left: -8px; }
-    .ticket-top::after { right: -8px; }
+    .ticket-banner::before { left: -7px; }
+    .ticket-banner::after { right: -7px; }
 
-    .big-box {
-      min-width: 108px;
-      max-width: 132px;
-      background: var(--accent);
-      color: #fff;
-      padding: 12px 10px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      flex-shrink: 0;
-    }
-    .ticket.is-upcoming .big-box { background: var(--upcoming); }
-    .ticket.is-ended .big-box { background: #7c726b; }
     .big-text {
-      font-size: 18px;
+      font-size: 19px;
       font-weight: 900;
       line-height: 1.2;
-      word-break: keep-all;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
-    .big-sub {
-      font-size: 10px;
-      opacity: 0.9;
-      margin-top: 3px;
-      font-weight: 700;
+    .big-text.is-long {
+      font-size: 16.5px;
     }
 
-    .head-info {
-      padding: 10px 12px;
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+    .status-pill {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      white-space: nowrap;
+      border: 1px solid rgba(255, 255, 255, 0.28);
     }
-    .head-line1 {
+    .status-pill.is-today {
+      background: #fff1f2;
+      color: var(--today);
+      border-color: #fff1f2;
+    }
+    .status-pill.is-soon {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fef3c7;
+    }
+
+    /* Row 2: Chain & Category & Favorite (full width, clean single row) */
+    .ticket-chainbar {
+      padding: 11px 15px 6px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 6px;
+      gap: 8px;
+    }
+    .chain-left {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+      flex: 1;
     }
     .chain-name {
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 900;
       color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .cat-tag {
-      font-size: 10.5px;
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
       color: var(--ink-muted);
       background: var(--surface-soft);
-      padding: 1px 7px;
-      border-radius: 5px;
+      padding: 2px 8px;
+      border-radius: 6px;
       white-space: nowrap;
     }
     .fav-btn {
+      flex-shrink: 0;
       appearance: none;
       border: none;
       background: transparent;
       cursor: pointer;
-      font-size: 18px;
+      font-size: 19px;
       line-height: 1;
       padding: 2px 4px;
       color: #cfc4b8;
-      margin-left: auto;
+      transition: transform 0.12s ease, color 0.12s ease;
     }
+    .fav-btn:hover { transform: scale(1.12); color: var(--star); }
     .fav-btn.active { color: var(--star); }
 
+    /* Body */
+    .ticket-body {
+      padding: 2px 15px 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
     .deal-title {
       margin: 0;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 800;
-      line-height: 1.35;
+      line-height: 1.4;
       color: var(--ink);
     }
     .badges {
       display: flex;
       flex-wrap: wrap;
-      gap: 4px;
-      margin-top: 2px;
+      gap: 5px;
     }
     .badge {
-      font-size: 10.5px;
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
       font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 5px;
-      line-height: 1.3;
+      padding: 2px 8px;
+      border-radius: 6px;
+      line-height: 1.35;
+      white-space: nowrap;
     }
     .b-new { background: var(--new-soft); color: var(--new); }
     .b-kids { background: var(--kids-soft); color: var(--kids); }
-    .b-soon { background: var(--warn-soft); color: var(--warn); }
-    .b-today { background: #fee2e2; color: #b91c1c; }
-    .b-upcoming { background: var(--upcoming-soft); color: var(--upcoming); }
-    .b-ended { background: #ece7e2; color: #6e645c; }
 
-    .ticket-body {
-      padding: 12px 14px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
     .deal-summary {
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 700;
-      color: var(--accent);
+      color: var(--accent-dark);
       background: var(--accent-soft);
-      padding: 6px 10px;
-      border-radius: 8px;
-      line-height: 1.4;
+      border-left: 3.5px solid var(--accent);
+      padding: 7px 10px;
+      border-radius: 0 8px 8px 0;
+      line-height: 1.45;
     }
     .deal-detail {
       margin: 0;
-      font-size: 13px;
+      font-size: 12.8px;
       color: var(--ink-sub);
+      line-height: 1.55;
     }
     .meta-list {
       display: grid;
-      grid-template-columns: auto 1fr;
+      grid-template-columns: 58px 1fr;
       gap: 4px 8px;
       font-size: 12px;
       color: var(--ink-sub);
-      background: var(--bg);
-      padding: 8px 10px;
-      border-radius: 8px;
+      background: #f8f5f0;
+      border: 1px solid #eee7dd;
+      padding: 9px 11px;
+      border-radius: 9px;
       margin-top: auto;
+      line-height: 1.45;
     }
     .meta-k {
       font-weight: 700;
@@ -517,44 +547,46 @@
       white-space: nowrap;
     }
 
+    /* Footer */
     .ticket-foot {
-      padding: 9px 14px;
+      padding: 10px 15px;
       border-top: 1px solid var(--line);
-      background: #fdfbf8;
+      background: #fcfaf7;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      font-size: 12px;
+      font-size: 12.5px;
     }
     .period-text {
-      font-weight: 700;
+      font-weight: 800;
       color: var(--ink);
+      white-space: nowrap;
     }
     .src-link {
       text-decoration: none;
       color: var(--new);
       font-weight: 700;
       white-space: nowrap;
-      font-size: 11.5px;
+      font-size: 12px;
     }
     .src-link:hover { text-decoration: underline; }
 
     /* Regular deals */
     .regular-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 14px;
     }
     .reg-card {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      padding: 13px 14px;
+      padding: 14px 16px;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 7px;
     }
     .reg-card.is-today {
       border-color: var(--accent);
@@ -571,32 +603,34 @@
       font-weight: 900;
       color: var(--accent);
       background: var(--accent-soft);
-      padding: 3px 9px;
+      padding: 3px 10px;
       border-radius: 999px;
+      white-space: nowrap;
     }
     .reg-big {
-      font-size: 14px;
+      font-size: 15px;
       font-weight: 900;
       color: var(--ink);
+      white-space: nowrap;
     }
     .reg-title {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 800;
       margin: 2px 0 0;
     }
     .reg-detail {
-      font-size: 12.5px;
+      font-size: 12.8px;
       color: var(--ink-sub);
       margin: 0;
     }
     .reg-foot {
       margin-top: auto;
-      padding-top: 6px;
+      padding-top: 8px;
       border-top: 1px dashed var(--line);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 11.5px;
+      font-size: 11.8px;
       color: var(--ink-muted);
       gap: 8px;
     }
@@ -604,7 +638,7 @@
     .empty-box {
       grid-column: 1 / -1;
       text-align: center;
-      padding: 36px 16px;
+      padding: 40px 16px;
       background: var(--surface);
       border: 1px dashed var(--line);
       border-radius: var(--radius);
@@ -613,7 +647,7 @@
     }
 
     footer {
-      margin-top: 36px;
+      margin-top: 40px;
       padding-top: 16px;
       border-top: 1px solid var(--line);
       font-size: 12px;
@@ -624,11 +658,17 @@
       gap: 8px;
     }
 
-    @media (max-width: 600px) {
-      .controls { position: static; }
+    /* Responsive breakpoints */
+    @media (max-width: 960px) {
+      .deals-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .top3-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .controls { position: static; padding: 12px; }
       .deals-grid { grid-template-columns: 1fr; }
-      .big-box { min-width: 92px; max-width: 108px; padding: 10px 8px; }
-      .big-text { font-size: 16px; }
+      .wrap { padding: 0 12px 56px; }
+      .big-text { font-size: 18px; }
+      .big-text.is-long { font-size: 15.5px; }
     }
   </style>
 </head>
@@ -662,7 +702,7 @@
 
       <div class="controls">
         <div class="quick-row">
-          <button type="button" class="toggle-btn active" data-toggle="activeOnly">開催中のみ</button>
+          <button type="button" class="toggle-btn" data-toggle="activeOnly">開催中のみ</button>
           <button type="button" class="toggle-btn kids" data-toggle="kidsOnly">子連れ◎</button>
           <button type="button" class="toggle-btn new" data-toggle="newOnly">NEW</button>
           <button type="button" class="toggle-btn soon" data-toggle="soonOnly">終了間近(3日以内)</button>
@@ -702,7 +742,7 @@
     // ===== DATA: ビルドスクリプトにより自動埋め込み =====
     const DATA = {
   "asof": "2026-12-27",
-  "updatedAtJst": "2026-12-27T08:43:16+09:00",
+  "updatedAtJst": "2026-12-27T08:49:36+09:00",
   "headline": "くら寿司きつねうどん無料や資さん子ども110円、年末半額も続々",
   "lede": "年末年始はくら寿司の1皿無料QRクーポンや資さんうどんのおこさま110円、ガストのミニソフト付きキッズセットなど子連れ向けセールが充実。12/27終了のから好し半額延長戦や12/28のとりの日パックもお見逃しなく。",
   "top3": [
@@ -1409,7 +1449,6 @@
         `).join("");
       }
 
-      // Sync initial toggle button states
       function syncToggleButtons() {
         document.querySelectorAll(".toggle-btn").forEach((btn) => {
           const key = btn.getAttribute("data-toggle");
@@ -1463,7 +1502,6 @@
             if (a.isNew !== b.isNew) return a.isNew ? -1 : 1;
             return a.end.localeCompare(b.end);
           }
-          // recommend
           if (a.kids !== b.kids) return a.kids ? -1 : 1;
           if (a.isNew !== b.isNew) return a.isNew ? -1 : 1;
           return a.end.localeCompare(b.end);
@@ -1481,49 +1519,45 @@
           const rem = diffDays(refIso, d.end);
           const untilStart = diffDays(refIso, d.start);
           const isFav = favs.has(d.id);
+          const isLongBig = String(d.big || "").length >= 7;
 
-          let statusBadge = "";
-          let bigSub = "";
+          let statusLabel = "開催中";
+          let statusCls = "";
           if (st === "ended") {
-            statusBadge = `<span class="badge b-ended">終了</span>`;
-            bigSub = "終了";
+            statusLabel = "終了";
           } else if (st === "upcoming") {
-            statusBadge = `<span class="badge b-upcoming">${fmtDate(d.start)}〜開始</span>`;
-            bigSub = untilStart === 1 ? "明日開始" : `${untilStart}日後開始`;
+            statusLabel = untilStart === 1 ? "明日開始" : `${fmtDate(d.start)}〜`;
           } else if (rem === 0) {
-            statusBadge = `<span class="badge b-today">今日まで！</span>`;
-            bigSub = "最終日";
+            statusLabel = "今日まで！";
+            statusCls = "is-today";
           } else if (rem <= 3) {
-            statusBadge = `<span class="badge b-soon">あと${rem}日</span>`;
-            bigSub = `残り${rem}日`;
-          } else {
-            bigSub = "開催中";
+            statusLabel = `あと${rem}日`;
+            statusCls = "is-soon";
           }
 
           return `
             <article class="ticket is-${st}" id="deal-${esc(d.id)}">
-              <div class="ticket-top">
-                <div class="big-box">
-                  <div class="big-text">${esc(d.big)}</div>
-                  <div class="big-sub">${esc(bigSub)}</div>
+              <div class="ticket-banner">
+                <div class="big-text ${isLongBig ? "is-long" : ""}" title="${esc(d.big)}">${esc(d.big)}</div>
+                <span class="status-pill ${statusCls}">${esc(statusLabel)}</span>
+              </div>
+              <div class="ticket-chainbar">
+                <div class="chain-left">
+                  <span class="chain-name" title="${esc(d.chain)}">${esc(d.chain)}</span>
+                  <span class="cat-tag">${esc(d.cat)}</span>
                 </div>
-                <div class="head-info">
-                  <div class="head-line1">
-                    <span class="chain-name">${esc(d.chain)}</span>
-                    <span class="cat-tag">${esc(d.cat)}</span>
-                    <button type="button" class="fav-btn ${isFav ? "active" : ""}" data-fav="${esc(d.id)}" title="行きたいリストに保存" aria-label="お気に入り">
-                      ${isFav ? "★" : "☆"}
-                    </button>
-                  </div>
+                <button type="button" class="fav-btn ${isFav ? "active" : ""}" data-fav="${esc(d.id)}" title="行きたいリストに保存" aria-label="お気に入り">
+                  ${isFav ? "★" : "☆"}
+                </button>
+              </div>
+              <div class="ticket-body">
+                <div class="title-block">
                   <h3 class="deal-title">${esc(d.title)}</h3>
                   <div class="badges">
                     ${d.isNew ? `<span class="badge b-new">NEW</span>` : ""}
                     ${d.kids ? `<span class="badge b-kids">子連れ◎</span>` : ""}
-                    ${statusBadge}
                   </div>
                 </div>
-              </div>
-              <div class="ticket-body">
                 <div class="deal-summary">${esc(d.deal)}</div>
                 <p class="deal-detail">${esc(d.detail)}</p>
                 <div class="meta-list">
@@ -1555,7 +1589,7 @@
                 <span class="reg-day">${esc(r.day)}${isToday ? "（本日！）" : ""}</span>
                 <span class="reg-big">${esc(r.big)}</span>
               </div>
-              <div class="head-line1">
+              <div class="chain-left">
                 <span class="chain-name">${esc(r.chain)}</span>
                 <span class="cat-tag">${esc(r.cat)}</span>
                 ${r.kids ? `<span class="badge b-kids">子連れ◎</span>` : ""}
@@ -1619,7 +1653,6 @@
           const card = e.target.closest(".top3-card");
           if (!card) return;
           const id = card.getAttribute("data-jump");
-          // Ensure target card is visible
           state.activeOnly = false;
           state.kidsOnly = false;
           state.newOnly = false;
