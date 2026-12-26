@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>外食チェーンお得まとめ｜海浜幕張・ファミリー向け</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-soft: #f4efe7;
+      --ink: #221c18;
+      --ink-sub: #61554d;
+      --ink-muted: #8a7c72;
+      --line: #e7ded3;
+      --accent: #d94e2a;
+      --accent-soft: #fdece6;
+      --kids: #1f7a5a;
+      --kids-soft: #e6f5ef;
+      --new: #1d4ed8;
+      --new-soft: #e8f0fe;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --upcoming: #6d28d9;
+      --upcoming-soft: #f3e8ff;
+      --star: #d97706;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(34, 28, 24, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 16px 64px;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #2b211c 0%, #432b22 60%, #6b3523 100%);
+      color: #fffaf5;
+      padding: 22px 0 24px;
+      margin-bottom: 18px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .hero-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .site-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: rgba(255,255,255,0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .asof-pill {
+      font-size: 12px;
+      color: #f3ddd2;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(20px, 4.4vw, 28px);
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    .hero-lede {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: #f4e6de;
+      max-width: 780px;
+    }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .stat-chip {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 10px;
+      padding: 5px 11px;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+    .stat-chip strong {
+      font-size: 16px;
+      font-weight: 900;
+      color: #ffd7ba;
+    }
+
+    /* Section heading */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 22px 0 12px;
+    }
+    .sec-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sec-title .bar {
+      width: 5px;
+      height: 18px;
+      border-radius: 3px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .sec-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* Top 3 spotlight */
+    .top3-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .top3-card {
+      background: var(--surface);
+      border: 1.5px solid #f0d7ca;
+      border-radius: var(--radius);
+      padding: 13px 14px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .top3-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(217, 78, 42, 0.12);
+    }
+    .top3-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .rank-badge {
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .top3-big {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--accent);
+    }
+    .top3-chain {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-sub);
+    }
+    .top3-title {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .top3-period {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: auto;
+    }
+
+    /* Filter Panel */
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      position: sticky;
+      top: 8px;
+      z-index: 20;
+    }
+    .quick-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+    .toggle-btn {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      color: var(--ink-sub);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .toggle-btn:hover { border-color: #cbbba9; }
+    .toggle-btn.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+    .toggle-btn.active.kids {
+      background: var(--kids);
+      border-color: var(--kids);
+    }
+    .toggle-btn.active.new {
+      background: var(--new);
+      border-color: var(--new);
+    }
+    .toggle-btn.active.soon {
+      background: var(--warn);
+      border-color: var(--warn);
+    }
+    .toggle-btn.active.fav {
+      background: var(--star);
+      border-color: var(--star);
+    }
+
+    .cat-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      scrollbar-width: thin;
+    }
+    .cat-btn {
+      flex: 0 0 auto;
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink-sub);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .cat-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .cat-btn .cnt {
+      font-weight: 500;
+      opacity: 0.78;
+      margin-left: 3px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1 1 200px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 8px 12px;
+      font-family: inherit;
+      font-size: 13.5px;
+      background: var(--bg);
+      color: var(--ink);
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--accent);
+      background: #fff;
+    }
+    .sort-select {
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 13px;
+      background: #fff;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .result-meta {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-left: auto;
+    }
+
+    /* Deal Cards (Coupon ticket style) */
+    .deals-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+    .ticket {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+      position: relative;
+    }
+    .ticket:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(34, 28, 24, 0.09);
+    }
+    .ticket.is-ended {
+      opacity: 0.58;
+      filter: grayscale(0.35);
+    }
+    .ticket.highlight {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .ticket-top {
+      display: flex;
+      align-items: stretch;
+      border-bottom: 1.5px dashed var(--line);
+      background: linear-gradient(90deg, #fff6f2 0%, #ffffff 65%);
+      position: relative;
+    }
+    .ticket-top::before,
+    .ticket-top::after {
+      content: "";
+      position: absolute;
+      bottom: -8px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--line);
+    }
+    .ticket-top::before { left: -8px; }
+    .ticket-top::after { right: -8px; }
+
+    .big-box {
+      min-width: 108px;
+      max-width: 132px;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .ticket.is-upcoming .big-box { background: var(--upcoming); }
+    .ticket.is-ended .big-box { background: #7c726b; }
+    .big-text {
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 1.2;
+      word-break: keep-all;
+    }
+    .big-sub {
+      font-size: 10px;
+      opacity: 0.9;
+      margin-top: 3px;
+      font-weight: 700;
+    }
+
+    .head-info {
+      padding: 10px 12px;
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .head-line1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .chain-name {
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .cat-tag {
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      background: var(--surface-soft);
+      padding: 1px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+    .fav-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      font-size: 18px;
+      line-height: 1;
+      padding: 2px 4px;
+      color: #cfc4b8;
+      margin-left: auto;
+    }
+    .fav-btn.active { color: var(--star); }
+
+    .deal-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 2px;
+    }
+    .badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      line-height: 1.3;
+    }
+    .b-new { background: var(--new-soft); color: var(--new); }
+    .b-kids { background: var(--kids-soft); color: var(--kids); }
+    .b-soon { background: var(--warn-soft); color: var(--warn); }
+    .b-today { background: #fee2e2; color: #b91c1c; }
+    .b-upcoming { background: var(--upcoming-soft); color: var(--upcoming); }
+    .b-ended { background: #ece7e2; color: #6e645c; }
+
+    .ticket-body {
+      padding: 12px 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .deal-summary {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 10px;
+      border-radius: 8px;
+      line-height: 1.4;
+    }
+    .deal-detail {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-sub);
+    }
+    .meta-list {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 4px 8px;
+      font-size: 12px;
+      color: var(--ink-sub);
+      background: var(--bg);
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-top: auto;
+    }
+    .meta-k {
+      font-weight: 700;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .ticket-foot {
+      padding: 9px 14px;
+      border-top: 1px solid var(--line);
+      background: #fdfbf8;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .period-text {
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .src-link {
+      text-decoration: none;
+      color: var(--new);
+      font-weight: 700;
+      white-space: nowrap;
+      font-size: 11.5px;
+    }
+    .src-link:hover { text-decoration: underline; }
+
+    /* Regular deals */
+    .regular-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+    .reg-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 13px 14px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .reg-card.is-today {
+      border-color: var(--accent);
+      background: #fff9f6;
+    }
+    .reg-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .reg-day {
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .reg-big {
+      font-size: 14px;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .reg-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      margin: 2px 0 0;
+    }
+    .reg-detail {
+      font-size: 12.5px;
+      color: var(--ink-sub);
+      margin: 0;
+    }
+    .reg-foot {
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1px dashed var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      gap: 8px;
+    }
+
+    .empty-box {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 36px 16px;
+      background: var(--surface);
+      border: 1px dashed var(--line);
+      border-radius: var(--radius);
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .controls { position: static; }
+      .deals-grid { grid-template-columns: 1fr; }
+      .big-box { min-width: 92px; max-width: 108px; padding: 10px 8px; }
+      .big-text { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <span class="site-badge">外食チェーンお得まとめ｜海浜幕張・ファミリー向け</span>
+        <span class="asof-pill" id="asofText"></span>
+      </div>
+      <h1 id="headlineText"></h1>
+      <p class="hero-lede" id="ledeText"></p>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="top3Section" hidden>
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="bar"></span>今週のおすすめ TOP3</h2>
+        <span class="sec-sub">タップすると該当クーポンへ移動</span>
+      </div>
+      <div class="top3-grid" id="top3Grid"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="bar"></span>開催中・予定のキャンペーン</h2>
+        <span class="sec-sub" id="shownCount"></span>
+      </div>
+
+      <div class="controls">
+        <div class="quick-row">
+          <button type="button" class="toggle-btn active" data-toggle="activeOnly">開催中のみ</button>
+          <button type="button" class="toggle-btn kids" data-toggle="kidsOnly">子連れ◎</button>
+          <button type="button" class="toggle-btn new" data-toggle="newOnly">NEW</button>
+          <button type="button" class="toggle-btn soon" data-toggle="soonOnly">終了間近(3日以内)</button>
+          <button type="button" class="toggle-btn fav" data-toggle="favOnly">★行きたい (<span id="favCount">0</span>)</button>
+          <button type="button" class="toggle-btn" data-toggle="showEnded">終了済みも表示</button>
+        </div>
+        <div class="cat-row" id="catRow"></div>
+        <div class="search-row">
+          <input type="search" id="searchInput" class="search-input" placeholder="チェーン名・メニュー・条件で検索（例：半額、キッズ、うどん）">
+          <select id="sortSelect" class="sort-select" aria-label="並び替え">
+            <option value="recommend">おすすめ順（子連れ・新着優先）</option>
+            <option value="endAsc">終了日が近い順</option>
+            <option value="newFirst">新着順</option>
+            <option value="startAsc">開始日が早い順</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="deals-grid" id="dealsGrid"></div>
+    </section>
+
+    <section id="regularSection">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="bar"></span>毎月の定例セール</h2>
+        <span class="sec-sub">決まった日に毎回お得になる定番企画</span>
+      </div>
+      <div class="regular-grid" id="regularGrid"></div>
+    </section>
+
+    <footer>
+      <span>条件・対象店舗・在庫状況は変更される場合があります。来店前に各出典リンクで最新情報をご確認ください。</span>
+      <a href="./data.json" target="_blank" rel="noopener">JSONデータ (data.json)</a>
+    </footer>
+  </main>
+
+  <script>
+    // ===== DATA: ビルドスクリプトにより自動埋め込み =====
+    const DATA = {
+  "asof": "2026-12-27",
+  "updatedAtJst": "2026-12-27T08:37:52+09:00",
+  "headline": "くら寿司きつねうどん無料や資さん子ども110円、年末半額も続々",
+  "lede": "年末年始はくら寿司の1皿無料QRクーポンや資さんうどんのおこさま110円、ガストのミニソフト付きキッズセットなど子連れ向けセールが充実。12/27終了のから好し半額延長戦や12/28のとりの日パックもお見逃しなく。",
+  "top3": [
+    "kurasushi-202612-qr",
+    "gusto-202612-kanpai",
+    "sukesan-202612-kids"
+  ],
+  "stats": {
+    "total": 27,
+    "active": 19,
+    "upcoming": 8,
+    "new": 27,
+    "kids": 26,
+    "regular": 2
+  },
+  "deals": [
+    {
+      "id": "kurasushi-202612-qr",
+      "chain": "くら寿司",
+      "cat": "回転寿司",
+      "title": "無料QRクーポン（厳選中とろ or きつねうどん）",
+      "deal": "厳選中とろ一貫(200円)またはきつねうどん(500円)が1品無料",
+      "big": "1皿無料",
+      "start": "2026-12-26",
+      "end": "2027-01-14",
+      "detail": "事前にQRクーポンを取得し、店頭レジで提示すると対象商品のうち1品が無料。通常500円のきつねうどんも選べて子連れにぴったりです。",
+      "cond": "店頭レジで1会計1,000円以上・1日1回まで・持ち帰り不可・予定数終了あり",
+      "how": "QRクーポン",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "アスキーグルメ",
+        "u": "https://ascii.jp/elem/000/004/464/4464660/?rss"
+      }
+    },
+    {
+      "id": "gusto-202612-kanpai",
+      "chain": "ガスト",
+      "cat": "ファミレス",
+      "title": "ガストの年末年始 わいわい乾杯フェス",
+      "deal": "ミニソフト＆ドリンクバー付きキッズセット536円〜・ポテト＆ピザ1,000円",
+      "big": "536円〜",
+      "start": "2026-12-22",
+      "end": "2027-01-04",
+      "detail": "キッズミニハンバーグプレートのセットが通常845円〜のところ536円〜、おもちゃ付きラッキーマヨコーンピザセットが679円〜に。家族で分けられるポテト＆ピザ1,000円も登場。",
+      "cond": "店内飲食限定・10:30〜・キッズメニューは小学生以下対象",
+      "how": "アプリ／SNSクーポン",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "sukesan-202612-kids",
+      "chain": "資さんうどん",
+      "cat": "和食・丼",
+      "title": "おこさまうどん110円＆ごぼ天うどん特価",
+      "deal": "通常329円のおこさまうどんが110円（ゼリー2個・工作付き）",
+      "big": "110円",
+      "start": "2026-12-24",
+      "end": "2027-01-13",
+      "detail": "小学生以下のおこさまうどんが温・冷どちらも110円。12/28までは名物ごぼ天うどん3本488円・5本549円の特価も同時実施しています。",
+      "cond": "小学生まで・店内飲食限定・12/24以降の新規開店店舗は対象外",
+      "how": "店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "karayoshi-202612-half",
+      "chain": "から好し",
+      "cat": "和食・丼",
+      "title": "半額クーポン延長戦（お子様・ポテト追加）",
+      "deal": "お子様プレート224円・ポテト90円・大判から揚げ274円が半額",
+      "big": "半額",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "detail": "人気の大判から揚げやハイボール(150円)に加え、お子様メニューとポテトフライも新たに半額対象。大判から揚げと専用ポテトは持ち帰りも可。",
+      "cond": "すかいらーくアプリ会員登録要・ガスト内から好し取扱店は対象外",
+      "how": "アプリ／店頭・持ち帰り",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "PR TIMES",
+        "u": "https://prtimes.com/main/html/rd/p/000000842.000017486.html"
+      }
+    },
+    {
+      "id": "yumean-202612-soft",
+      "chain": "夢庵",
+      "cat": "和食・丼",
+      "title": "ジョブチューン全品合格記念 ミニソフト無料",
+      "deal": "対象4品の注文で北海道濃厚ミニソフトが無料",
+      "big": "ソフト無料",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "detail": "上海老天丼・牛もつ鍋セット・黒豚つけ汁うどん・こぼれいくら海鮮茶漬け膳のいずれかに、お値段そのままで北海道濃厚ミニソフトが付きます。",
+      "cond": "店内飲食限定・すかいらーくアプリのクーポン利用",
+      "how": "アプリ",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "kappasushi-202612-kani",
+      "chain": "かっぱ寿司",
+      "cat": "回転寿司",
+      "title": "贅沢 蟹食べ比べ三貫 何皿でも10%OFF",
+      "deal": "通常759円〜の蟹食べ比べ三貫が何皿頼んでも10%OFF",
+      "big": "10%OFF",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "detail": "生本ずわい蟹など3種の蟹を味わえる「贅沢 蟹食べ比べ三貫」が4日間限定で何度でも10%OFFになる公式アプリクーポンです。",
+      "cond": "店内飲食で1会計2,000円以上・1組1クーポンまで",
+      "how": "アプリ",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "PR TIMES",
+        "u": "https://prtimes.com/main/html/rd/p/000001281.000018731.html"
+      }
+    },
+    {
+      "id": "yoshinoya-202612-family",
+      "chain": "吉野家",
+      "cat": "和食・丼",
+      "title": "牛皿ファミリーパック＋から揚げ9個 300円引き",
+      "deal": "3人前＋から揚げ9個1,936円・4人前＋から揚げ9個2,152円",
+      "big": "300円引き",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "detail": "持ち帰り用の牛皿ファミリーパック（3人前または4人前）とから揚げ9個のセットがアプリクーポンで300円引きになります。",
+      "cond": "12/27 23:00まで・から揚げ販売店舗限定",
+      "how": "アプリ／持ち帰り",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "PR TIMES",
+        "u": "https://prtimes.com/main/html/rd/p/000000638.000019432.html"
+      }
+    },
+    {
+      "id": "fujiya-202612-thanks",
+      "chain": "不二家洋菓子店",
+      "cat": "カフェ・スイーツ",
+      "title": "年末大感謝祭 2個買うと1個無料",
+      "deal": "ペコちゃんのほっぺ・バウムクーヘン2個購入ごとに同一品1個進呈",
+      "big": "2個で1個無料",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "detail": "ペコちゃんのほっぺ（カスタード166円）と不二家のバウムクーヘン（176円）を2個買うごとに同じ商品を1個プレゼント。",
+      "cond": "予約不可・1会計につき各商品3個まで進呈・なくなり次第終了",
+      "how": "店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "kfc-202612-torinohi",
+      "chain": "ケンタッキー",
+      "cat": "ファストフード",
+      "title": "12月のとりの日パック",
+      "deal": "オリジナルチキン4P＋ナゲット5Pが510円お得な1,290円",
+      "big": "510円お得",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "detail": "毎月28日限定パック。単品積上げ1,800円が1,290円になり、ポテトSやビスケット等のサイドメニューも2個390円で追加購入できます。",
+      "cond": "12/28限定・デリバリー対象外（毎月28日にも定例実施）",
+      "how": "店頭／持ち帰り",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "グルメ Watch",
+        "u": "https://gourmet.watch.impress.co.jp/docs/news/2166340.html"
+      }
+    },
+    {
+      "id": "steakgusto-202612-nikunohi",
+      "chain": "ステーキガスト",
+      "cat": "ファミレス",
+      "title": "ニクの日フェア 厳選3品29%OFF",
+      "deal": "サラダバー・カレー・ドリンクバー付き人気3品が29%OFF",
+      "big": "29%OFF",
+      "start": "2026-12-24",
+      "end": "2026-12-29",
+      "detail": "みすじステーキ＆超粗びきステーキバーグが3,694円→2,622円など3品が大幅割引。サラダ・カレー・スープ・パン食べ放題とドリンクバー付きです。",
+      "cond": "対象3品限定・一部店舗で価格や内容が異なる場合あり",
+      "how": "店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "gyukaku-202612-nikunohi",
+      "chain": "牛角焼肉食堂",
+      "cat": "その他",
+      "title": "2026年最後の肉の日 お肉1.5倍",
+      "deal": "対象焼肉定食2品のお肉がプラス110円で1.5倍に増量",
+      "big": "+110円で1.5倍",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "detail": "フードコートの牛角焼肉食堂で、牛カルビ焼肉定食(1,089円)と旨辛豚肩ロース焼肉定食(979円)のお肉が+110円で1.5倍になります。",
+      "cond": "12/29限定・一部未実施店舗あり（千葉県内店舗は対象外リストに含まれず）",
+      "how": "店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "skylark-202612-takarakuji",
+      "chain": "すかいらーくグループ",
+      "cat": "ファミレス",
+      "title": "すかいらーく年末宝くじ（ガスト等16ブランド）",
+      "deal": "会計500円ごとに1枚進呈・1等1万pt（ハズレなし参加賞5pt）",
+      "big": "ハズレなし",
+      "start": "2026-12-22",
+      "end": "2026-12-30",
+      "detail": "ガスト・バーミヤン・夢庵・ステーキガストなど16ブランドで500円ごとにアプリ内宝くじを進呈。元日に当選発表されます。",
+      "cond": "アプリ会員登録＆会計時バーコード提示・上限なし（外部宅配は対象外）",
+      "how": "アプリ",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "PR TIMES",
+        "u": "https://prtimes.com/main/html/rd/p/000000856.000017486.html"
+      }
+    },
+    {
+      "id": "mcdonalds-202612-party",
+      "chain": "マクドナルド",
+      "cat": "ファストフード",
+      "title": "トクニナルド パーティーセット",
+      "deal": "Aセット1,420円(500円お得)・ナゲット30P入りBセット2,400円(700円お得)",
+      "big": "最大700円お得",
+      "start": "2026-12-16",
+      "end": "2026-12-31",
+      "detail": "ポテトL×2・ももチキン×2・ナゲット10P(A)または30P＋アップルパイ×2(B)の詰め合わせ。家族や親戚の集まりに便利です。",
+      "cond": "10:30〜閉店まで・デリバリーおよび一部店舗対象外",
+      "how": "店頭／持ち帰り",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "マクドナルド公式",
+        "u": "https://www.mcdonalds.co.jp/company/news/2026/1208a/"
+      }
+    },
+    {
+      "id": "anrakutei-202612-nikunohi",
+      "chain": "安楽亭",
+      "cat": "その他",
+      "title": "年末大感謝 肉の日祭り",
+      "deal": "ファミリーカルビ半額319円・黒毛和牛カルビ＆上タン塩911円",
+      "big": "カルビ319円",
+      "start": "2026-12-24",
+      "end": "2026-12-31",
+      "detail": "通常638円のファミリーカルビが319円、黒毛和牛カルビ・上タン塩(各1,628円)が911円になる年末クーポンを配信中です。",
+      "cond": "クーポンは1人2点まで・別途有料商品の注文要・一部店舗対象外",
+      "how": "クーポン／店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "hanamaru-202612-toshikoshi",
+      "chain": "はなまるうどん",
+      "cat": "和食・丼",
+      "title": "大晦日限定 年越し天ぷらセット",
+      "deal": "上海老天2本700円(40円お得)・野菜かき揚げ2個350円(10円お得)",
+      "big": "40円お得",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "detail": "大晦日限定で通常の大海老天より大きい「上海老天」を販売。2本セットで買うと40円お得になり、持ち帰りにも使えます。",
+      "cond": "12/31限定・予定数なくなり次第終了",
+      "how": "店頭／持ち帰り",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "steakmiya-202612-lunch",
+      "chain": "ステーキ宮",
+      "cat": "ファミレス",
+      "title": "大型連休特別ランチメニュー 優待券プレゼント",
+      "deal": "対象ランチ注文で次回使える300円OFF券×3枚(計900円分)進呈",
+      "big": "900円分進呈",
+      "start": "2026-12-26",
+      "end": "2027-01-03",
+      "detail": "特別ランチメニューを1品注文するごとに300円OFFクーポン3枚セット（1月・2月・3月に各1枚利用可）をプレゼントします。",
+      "cond": "優待券は次回以降1人1,000円以上の店内飲食で1枚利用可・羽田空港店等対象外",
+      "how": "店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "ステーキ宮公式",
+        "u": "https://www.miya.com/campaign/detail.php?miya_campaign_no=682"
+      }
+    },
+    {
+      "id": "nilax-202612-kids",
+      "chain": "ニラックスブッフェ",
+      "cat": "ファミレス",
+      "title": "小学生全コース1,099円＆最大15%OFF",
+      "deal": "全コース小学生1,099円・年内10%OFFクーポン／WEB早割15%OFF",
+      "big": "小学生1,099円",
+      "start": "2026-12-26",
+      "end": "2027-01-03",
+      "detail": "グランブッフェ等の対象36店舗で小学生料金が一律1,099円に。12/31まで10%OFFクーポン、1/24まで前日WEB予約で早割15%OFFも実施。",
+      "cond": "対象36店舗・早割15%OFFはスペシャルコース以上かつ時間指定あり・併用不可",
+      "how": "店頭／WEB予約",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "kappasushi-202612-omikuji",
+      "chain": "かっぱ寿司",
+      "cat": "回転寿司",
+      "title": "ハズレなし！かっぱのおみくじ",
+      "deal": "大吉200円引き・中吉150円引きの何度でも使えるクーポンが必ず当たる",
+      "big": "最大200円引き",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "detail": "公式アプリでおみくじを引くと必ずデジタルクーポンを獲得。獲得クーポンは1/14〜2/28の期間中、お会計ごとに何度でも使えます。",
+      "cond": "公式アプリ会員1人1回・利用は1/14〜2/28の店内飲食（1,500円/2,000円以上）",
+      "how": "アプリ",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "PR TIMES",
+        "u": "https://prtimes.com/main/html/rd/p/000001282.000018731.html"
+      }
+    },
+    {
+      "id": "fujiya-202701-kintogin",
+      "chain": "不二家洋菓子店",
+      "cat": "カフェ・スイーツ",
+      "title": "ダブルシュー「金と銀」5個セット特別価格",
+      "deal": "復活シュークリーム「金と銀」5個セットが通常810円→777円",
+      "big": "5個777円",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "detail": "カスタードとシャンテリークリームの2層仕立て「金と銀」が復活し、三が日限定で5個セットが縁起の良い777円になります。",
+      "cond": "三が日限定・一部店舗では取り扱いなし",
+      "how": "店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "karayoshi-202612-party",
+      "chain": "から好し",
+      "cat": "和食・丼",
+      "title": "スペシャルパーティーセット ネット注文10%OFF",
+      "deal": "から揚げ12個＋手羽先6本＋ポテトが3,120円→2,808円",
+      "big": "10%OFF",
+      "start": "2026-12-17",
+      "end": "2027-01-04",
+      "detail": "3〜4人向けの4種から揚げ大皿セットがネット注文限定で10%OFF。年末年始のホームパーティーに便利です。",
+      "cond": "ネット注文限定・ガスト内から好し取扱店では販売なし",
+      "how": "持ち帰り／ネット注文",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "sukiya-202612-tokusuki4",
+      "chain": "すき家",
+      "cat": "和食・丼",
+      "title": "12月得すきクーポン 第4弾",
+      "deal": "黒毛和牛 霜降り和牛丼80円引き・Sukiシェイク全サイズ30円引き",
+      "big": "80円引き",
+      "start": "2026-12-22",
+      "end": "2027-01-05",
+      "detail": "期間中は何度でも使え、1会計につき各3個まで割引。いちご味を含む全Sukiシェイクも30円引きになります。",
+      "cond": "アプリ決済または店頭提示・デリバリー対象外",
+      "how": "アプリ",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "すき家公式",
+        "u": "https://www.sukiya.jp/news/2026/12/20261221coupon.html"
+      }
+    },
+    {
+      "id": "bannai-202612-coupon",
+      "chain": "喜多方ラーメン坂内",
+      "cat": "中華・ラーメン",
+      "title": "年末年始限定 何度でも100円引きクーポン",
+      "deal": "麺類が期間中何度でも100円引き＋トッピング1品無料クーポン",
+      "big": "何度でも100円引",
+      "start": "2026-12-23",
+      "end": "2027-01-05",
+      "detail": "公式アプリで麺類100円引きと、メンマ・白髪ねぎなど5種から選べるトッピング無料クーポンを配信しています。",
+      "cond": "併用不可・おこさまメニューや季節商品・持ち帰りは100円引き対象外",
+      "how": "アプリ",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "yoshinoya-202612-kakuni",
+      "chain": "吉野家",
+      "cat": "和食・丼",
+      "title": "お年玉クーポン 厚切り豚角煮定食100円引き",
+      "deal": "夜限定の厚切り豚角煮定食(1,107円)・牛小鉢定食(1,329円)が100円引き",
+      "big": "100円引き",
+      "start": "2026-12-28",
+      "end": "2027-01-08",
+      "detail": "12/28 15時から配信される公式アプリ限定お年玉クーポンで、夜限定の厚切り豚角煮定食2種が100円引きになります。",
+      "cond": "12/28 15:00〜1/8 24:00・夜限定メニュー販売店舗のみ",
+      "how": "アプリ",
+      "kids": false,
+      "isNew": true,
+      "src": {
+        "n": "吉野家公式",
+        "u": "https://www.yoshinoya.com/campaign/otoshidama_coupon_202612/"
+      }
+    },
+    {
+      "id": "hanamaru-202701-omikuji",
+      "chain": "はなまるうどん",
+      "cat": "和食・丼",
+      "title": "はなまる新春おみくじ（スクラッチ＆30円引き券）",
+      "deal": "スクラッチで大海老天・唐揚げ等1品無料、外れても全員30円引き券",
+      "big": "天ぷら1品無料",
+      "start": "2027-01-01",
+      "end": "2027-01-10",
+      "detail": "会計時に配布されるスクラッチで大はなまる（大海老天無料）などが当たり、外れても必ずうどん1杯30円引きクーポンが付きます。",
+      "cond": "利用期間は1/4〜1/19・なくなり次第終了・新習志野湯〜ねる店等一部店舗対象外",
+      "how": "店頭／持ち帰り",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "PR TIMES",
+        "u": "https://prtimes.com/main/html/rd/p/000000642.000019432.html"
+      }
+    },
+    {
+      "id": "kairikiya-202612-nenmatsu",
+      "chain": "ラーメン魁力屋",
+      "cat": "中華・ラーメン",
+      "title": "年末感謝祭＆お子さまラーメン半額",
+      "deal": "お子さまラーメン半額110円（〜1/11）・大人ラーメン全品100円引き（〜12/31）",
+      "big": "お子さま半額",
+      "start": "2026-12-26",
+      "end": "2027-01-11",
+      "detail": "冬休み中はお子さまラーメンが半額（税抜100円）。さらに12/31までは看板の背脂醤油や期間限定ラーメンも全品税抜100円引きです。",
+      "cond": "店内飲食限定・大人全品100円引きは12/31まで・お子さまセットは100円引き対象外",
+      "how": "店頭",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "washokusato-202612-hayawari",
+      "chain": "和食さと",
+      "cat": "和食・丼",
+      "title": "年末年始 持ち帰り早割10%OFF",
+      "deal": "前日までの予約で持ち帰り寿司やパーティーセット・年越しそばが10%OFF",
+      "big": "10%OFF",
+      "start": "2026-12-03",
+      "end": "2027-01-20",
+      "detail": "親戚が集まる年末年始の持ち帰りメニューが前日予約で10%OFF。大海老天付年越しそば（970円→873円）は12/30までの予約で対象です。",
+      "cond": "受取前日までに予約・年越しそばは12/30予約締切（公式HP注文は対象外）",
+      "how": "持ち帰り／事前予約",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "いこーよニュース",
+        "u": "https://report.iko-yo.net/articles/36691"
+      }
+    },
+    {
+      "id": "yayoiken-202701-nabe",
+      "chain": "やよい軒",
+      "cat": "和食・丼",
+      "title": "鍋限定クーポンガチャ",
+      "deal": "公式アプリガチャで対象鍋定食5品に使える30〜100円引きクーポン",
+      "big": "最大100円引き",
+      "start": "2027-01-07",
+      "end": "2027-01-25",
+      "detail": "すき焼き定食やチゲ定食・水炊き定食など人気鍋5品に使える1等100円〜4等30円引きクーポンがアプリガチャで必ず当たります。",
+      "cond": "期間中1回のみ抽選・対象5品のうち1品に1回限り利用可",
+      "how": "アプリ",
+      "kids": true,
+      "isNew": true,
+      "src": {
+        "n": "やよい軒公式",
+        "u": "https://www.yayoiken.com/contents/news/261224_snscp.html"
+      }
+    }
+  ],
+  "regular": [
+    {
+      "id": "reg-kfc-28",
+      "chain": "ケンタッキー",
+      "cat": "ファストフード",
+      "day": "毎月28日",
+      "title": "にわとりの日「とりの日パック」",
+      "big": "510円お得",
+      "detail": "オリジナルチキン4ピースとナゲット5ピースのセットが通常積上げ価格1,800円のところ1,290円に。",
+      "cond": "毎月28日限定・デリバリー対象外",
+      "how": "店頭／持ち帰り",
+      "kids": true,
+      "src": {
+        "n": "ケンタッキー公式",
+        "u": "https://www.kfc.co.jp/lp/torinohipack28"
+      },
+      "daysOfMonth": [
+        28
+      ]
+    },
+    {
+      "id": "reg-marugame-1",
+      "chain": "丸亀製麺",
+      "cat": "和食・丼",
+      "day": "毎月1日",
+      "title": "釜揚げうどんの日（半額）",
+      "big": "半額",
+      "detail": "看板商品の「釜揚げうどん（並・大・得）」を終日半額で提供。※2027年1月1日は年始休業に伴い全店未実施。",
+      "cond": "店内飲食限定・1月1日は未実施（一部SC店舗含む全店対象外）",
+      "how": "店頭",
+      "kids": true,
+      "src": {
+        "n": "丸亀製麺公式",
+        "u": "https://jp.marugame.com/en/important/l3abh288e/index.html"
+      },
+      "daysOfMonth": [
+        1
+      ]
+    }
+  ],
+  "sourcesSummary": {
+    "A": 18,
+    "B": 8,
+    "C": 18,
+    "D": 15
+  }
+};
+    // ===== /DATA =====
+
+    (function () {
+      const CATS = [
+        "すべて",
+        "ファミレス",
+        "ファストフード",
+        "回転寿司",
+        "ピザ",
+        "和食・丼",
+        "中華・ラーメン",
+        "カフェ・スイーツ",
+        "その他"
+      ];
+      const WDAYS = ["日", "月", "火", "水", "木", "金", "土"];
+      const FAV_KEY = "gourmet_deals_favs_v1";
+
+      function loadFavs() {
+        try {
+          const raw = localStorage.getItem(FAV_KEY);
+          const arr = JSON.parse(raw || "[]");
+          return new Set(Array.isArray(arr) ? arr : []);
+        } catch (_e) {
+          return new Set();
+        }
+      }
+
+      function saveFavs(set) {
+        try {
+          localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(set)));
+        } catch (_e) {}
+      }
+
+      function todayIsoJst() {
+        const now = new Date();
+        const jst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
+        const y = jst.getFullYear();
+        const m = String(jst.getMonth() + 1).padStart(2, "0");
+        const d = String(jst.getDate()).padStart(2, "0");
+        return `${y}-${m}-${d}`;
+      }
+
+      function parseYmd(s) {
+        const [y, m, d] = s.split("-").map(Number);
+        return new Date(y, m - 1, d);
+      }
+
+      function diffDays(aIso, bIso) {
+        const ms = parseYmd(bIso).getTime() - parseYmd(aIso).getTime();
+        return Math.round(ms / 86400000);
+      }
+
+      function fmtDate(iso) {
+        const d = parseYmd(iso);
+        return `${d.getMonth() + 1}/${d.getDate()}(${WDAYS[d.getDay()]})`;
+      }
+
+      function esc(s) {
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function getStatus(deal, refIso) {
+        if (deal.end < refIso) return "ended";
+        if (deal.start > refIso) return "upcoming";
+        return "active";
+      }
+
+      const todayIso = todayIsoJst();
+      const refIso = todayIso >= (DATA.asof || "") ? todayIso : DATA.asof;
+      const favs = loadFavs();
+
+      const state = {
+        activeOnly: false,
+        kidsOnly: false,
+        newOnly: false,
+        soonOnly: false,
+        favOnly: false,
+        showEnded: false,
+        cat: "すべて",
+        q: "",
+        sort: "recommend"
+      };
+
+      // Hero
+      document.getElementById("asofText").textContent = `基準日: ${DATA.asof || refIso} 更新`;
+      document.getElementById("headlineText").textContent = DATA.headline || "外食チェーンお得まとめ";
+      document.getElementById("ledeText").textContent = DATA.lede || "";
+
+      const deals = Array.isArray(DATA.deals) ? DATA.deals : [];
+      const regular = Array.isArray(DATA.regular) ? DATA.regular : [];
+
+      const activeCount = deals.filter((d) => getStatus(d, refIso) === "active").length;
+      const upcomingCount = deals.filter((d) => getStatus(d, refIso) === "upcoming").length;
+      const kidsCount = deals.filter((d) => d.kids && getStatus(d, refIso) !== "ended").length;
+      const newCount = deals.filter((d) => d.isNew && getStatus(d, refIso) !== "ended").length;
+
+      document.getElementById("heroStats").innerHTML = [
+        `<span class="stat-chip">開催中 <strong>${activeCount}</strong>件</span>`,
+        `<span class="stat-chip">開催予定 <strong>${upcomingCount}</strong>件</span>`,
+        `<span class="stat-chip">子連れ◎ <strong>${kidsCount}</strong>件</span>`,
+        `<span class="stat-chip">NEW <strong>${newCount}</strong>件</span>`,
+        `<span class="stat-chip">毎月定例 <strong>${regular.length}</strong>件</span>`
+      ].join("");
+
+      // Top 3
+      const top3Ids = Array.isArray(DATA.top3) ? DATA.top3 : [];
+      const dealMap = new Map(deals.map((d) => [d.id, d]));
+      const top3Deals = top3Ids.map((id) => dealMap.get(id)).filter(Boolean);
+      if (top3Deals.length > 0) {
+        const sec = document.getElementById("top3Section");
+        sec.hidden = false;
+        document.getElementById("top3Grid").innerHTML = top3Deals.map((d, idx) => `
+          <div class="top3-card" data-jump="${esc(d.id)}">
+            <div class="top3-head">
+              <span class="rank-badge">おすすめ #${idx + 1}</span>
+              <span class="top3-big">${esc(d.big)}</span>
+            </div>
+            <div class="top3-chain">${esc(d.chain)}・${esc(d.cat)}${d.kids ? " / 子連れ◎" : ""}</div>
+            <div class="top3-title">${esc(d.title)}</div>
+            <div class="top3-period">${fmtDate(d.start)} 〜 ${fmtDate(d.end)}</div>
+          </div>
+        `).join("");
+      }
+
+      // Sync initial toggle button states
+      function syncToggleButtons() {
+        document.querySelectorAll(".toggle-btn").forEach((btn) => {
+          const key = btn.getAttribute("data-toggle");
+          btn.classList.toggle("active", Boolean(state[key]));
+        });
+        document.getElementById("favCount").textContent = String(favs.size);
+      }
+
+      function renderCats() {
+        const base = deals.filter((d) => state.showEnded || getStatus(d, refIso) !== "ended");
+        const counts = {};
+        base.forEach((d) => {
+          counts[d.cat] = (counts[d.cat] || 0) + 1;
+        });
+        document.getElementById("catRow").innerHTML = CATS.map((c) => {
+          const n = c === "すべて" ? base.length : (counts[c] || 0);
+          return `<button type="button" class="cat-btn ${state.cat === c ? "active" : ""}" data-cat="${esc(c)}">${esc(c)}<span class="cnt">(${n})</span></button>`;
+        }).join("");
+      }
+
+      function renderDeals() {
+        const q = state.q.trim().toLowerCase();
+        let list = deals.filter((d) => {
+          const st = getStatus(d, refIso);
+          if (!state.showEnded && st === "ended") return false;
+          if (state.activeOnly && st !== "active") return false;
+          if (state.kidsOnly && !d.kids) return false;
+          if (state.newOnly && !d.isNew) return false;
+          if (state.soonOnly) {
+            if (st !== "active") return false;
+            const rem = diffDays(refIso, d.end);
+            if (rem < 0 || rem > 3) return false;
+          }
+          if (state.favOnly && !favs.has(d.id)) return false;
+          if (state.cat !== "すべて" && d.cat !== state.cat) return false;
+          if (q) {
+            const hay = `${d.chain} ${d.cat} ${d.title} ${d.deal} ${d.big} ${d.detail} ${d.cond} ${d.how}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const statusOrder = { active: 0, upcoming: 1, ended: 2 };
+        list.sort((a, b) => {
+          const sa = statusOrder[getStatus(a, refIso)];
+          const sb = statusOrder[getStatus(b, refIso)];
+          if (sa !== sb) return sa - sb;
+          if (state.sort === "endAsc") return a.end.localeCompare(b.end);
+          if (state.sort === "startAsc") return a.start.localeCompare(b.start);
+          if (state.sort === "newFirst") {
+            if (a.isNew !== b.isNew) return a.isNew ? -1 : 1;
+            return a.end.localeCompare(b.end);
+          }
+          // recommend
+          if (a.kids !== b.kids) return a.kids ? -1 : 1;
+          if (a.isNew !== b.isNew) return a.isNew ? -1 : 1;
+          return a.end.localeCompare(b.end);
+        });
+
+        document.getElementById("shownCount").textContent = `${list.length}件表示`;
+        const grid = document.getElementById("dealsGrid");
+        if (list.length === 0) {
+          grid.innerHTML = `<div class="empty-box">条件に一致するキャンペーンはありません。絞り込みを解除してお試しください。</div>`;
+          return;
+        }
+
+        grid.innerHTML = list.map((d) => {
+          const st = getStatus(d, refIso);
+          const rem = diffDays(refIso, d.end);
+          const untilStart = diffDays(refIso, d.start);
+          const isFav = favs.has(d.id);
+
+          let statusBadge = "";
+          let bigSub = "";
+          if (st === "ended") {
+            statusBadge = `<span class="badge b-ended">終了</span>`;
+            bigSub = "終了";
+          } else if (st === "upcoming") {
+            statusBadge = `<span class="badge b-upcoming">${fmtDate(d.start)}〜開始</span>`;
+            bigSub = untilStart === 1 ? "明日開始" : `${untilStart}日後開始`;
+          } else if (rem === 0) {
+            statusBadge = `<span class="badge b-today">今日まで！</span>`;
+            bigSub = "最終日";
+          } else if (rem <= 3) {
+            statusBadge = `<span class="badge b-soon">あと${rem}日</span>`;
+            bigSub = `残り${rem}日`;
+          } else {
+            bigSub = "開催中";
+          }
+
+          return `
+            <article class="ticket is-${st}" id="deal-${esc(d.id)}">
+              <div class="ticket-top">
+                <div class="big-box">
+                  <div class="big-text">${esc(d.big)}</div>
+                  <div class="big-sub">${esc(bigSub)}</div>
+                </div>
+                <div class="head-info">
+                  <div class="head-line1">
+                    <span class="chain-name">${esc(d.chain)}</span>
+                    <span class="cat-tag">${esc(d.cat)}</span>
+                    <button type="button" class="fav-btn ${isFav ? "active" : ""}" data-fav="${esc(d.id)}" title="行きたいリストに保存" aria-label="お気に入り">
+                      ${isFav ? "★" : "☆"}
+                    </button>
+                  </div>
+                  <h3 class="deal-title">${esc(d.title)}</h3>
+                  <div class="badges">
+                    ${d.isNew ? `<span class="badge b-new">NEW</span>` : ""}
+                    ${d.kids ? `<span class="badge b-kids">子連れ◎</span>` : ""}
+                    ${statusBadge}
+                  </div>
+                </div>
+              </div>
+              <div class="ticket-body">
+                <div class="deal-summary">${esc(d.deal)}</div>
+                <p class="deal-detail">${esc(d.detail)}</p>
+                <div class="meta-list">
+                  <span class="meta-k">利用方法</span><span>${esc(d.how)}</span>
+                  <span class="meta-k">主な条件</span><span>${esc(d.cond)}</span>
+                </div>
+              </div>
+              <div class="ticket-foot">
+                <span class="period-text">${fmtDate(d.start)} 〜 ${fmtDate(d.end)}</span>
+                <a class="src-link" href="${esc(d.src.u)}" target="_blank" rel="noopener noreferrer">${esc(d.src.n)} ↗</a>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      function renderRegular() {
+        const grid = document.getElementById("regularGrid");
+        if (regular.length === 0) {
+          document.getElementById("regularSection").hidden = true;
+          return;
+        }
+        const dayNum = parseYmd(refIso).getDate();
+        grid.innerHTML = regular.map((r) => {
+          const isToday = Array.isArray(r.daysOfMonth) && r.daysOfMonth.includes(dayNum);
+          return `
+            <article class="reg-card ${isToday ? "is-today" : ""}">
+              <div class="reg-top">
+                <span class="reg-day">${esc(r.day)}${isToday ? "（本日！）" : ""}</span>
+                <span class="reg-big">${esc(r.big)}</span>
+              </div>
+              <div class="head-line1">
+                <span class="chain-name">${esc(r.chain)}</span>
+                <span class="cat-tag">${esc(r.cat)}</span>
+                ${r.kids ? `<span class="badge b-kids">子連れ◎</span>` : ""}
+              </div>
+              <h3 class="reg-title">${esc(r.title)}</h3>
+              <p class="reg-detail">${esc(r.detail)}</p>
+              <div class="reg-foot">
+                <span>${esc(r.how)} / ${esc(r.cond)}</span>
+                <a class="src-link" href="${esc(r.src.u)}" target="_blank" rel="noopener noreferrer">${esc(r.src.n)} ↗</a>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      // Events
+      document.querySelector(".quick-row").addEventListener("click", (e) => {
+        const btn = e.target.closest(".toggle-btn");
+        if (!btn) return;
+        const key = btn.getAttribute("data-toggle");
+        state[key] = !state[key];
+        if (key === "activeOnly" && state.activeOnly) state.showEnded = false;
+        if (key === "showEnded" && state.showEnded) state.activeOnly = false;
+        syncToggleButtons();
+        renderCats();
+        renderDeals();
+      });
+
+      document.getElementById("catRow").addEventListener("click", (e) => {
+        const btn = e.target.closest(".cat-btn");
+        if (!btn) return;
+        state.cat = btn.getAttribute("data-cat");
+        renderCats();
+        renderDeals();
+      });
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        state.q = e.target.value;
+        renderDeals();
+      });
+
+      document.getElementById("sortSelect").addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        renderDeals();
+      });
+
+      document.getElementById("dealsGrid").addEventListener("click", (e) => {
+        const btn = e.target.closest(".fav-btn");
+        if (!btn) return;
+        const id = btn.getAttribute("data-fav");
+        if (favs.has(id)) favs.delete(id);
+        else favs.add(id);
+        saveFavs(favs);
+        syncToggleButtons();
+        renderDeals();
+      });
+
+      const top3Grid = document.getElementById("top3Grid");
+      if (top3Grid) {
+        top3Grid.addEventListener("click", (e) => {
+          const card = e.target.closest(".top3-card");
+          if (!card) return;
+          const id = card.getAttribute("data-jump");
+          // Ensure target card is visible
+          state.activeOnly = false;
+          state.kidsOnly = false;
+          state.newOnly = false;
+          state.soonOnly = false;
+          state.favOnly = false;
+          state.cat = "すべて";
+          state.q = "";
+          document.getElementById("searchInput").value = "";
+          syncToggleButtons();
+          renderCats();
+          renderDeals();
+          const el = document.getElementById(`deal-${id}`);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth", block: "center" });
+            el.classList.add("highlight");
+            setTimeout(() => el.classList.remove("highlight"), 1800);
+          }
+        });
+      }
+
+      syncToggleButtons();
+      renderCats();
+      renderDeals();
+      renderRegular();
+    })();
+  </script>
+</body>
+</html>
